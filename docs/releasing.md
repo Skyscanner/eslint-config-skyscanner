@@ -1,6 +1,6 @@
 ## Releasing
 
-This package can be published by members of the Koala team and authorised Skyscanner contributors.
+This package can be published by members of the owners team and authorised Skyscanner contributors. Check Cortex for up-to-date information on ownership.
 
 ### Stable release
 

@@ -115,7 +115,6 @@ const List = ({ items = EMPTY_LIST }) => items.map((i) => <Item key={i} />);
 If a file is genuinely stuck on the old pattern and can't be migrated in this PR, suppress locally with an `eslint-disable` comment and link to the owning ticket:
 
 ```jsx
-// eslint-disable-next-line @eslint-react/no-forward-ref -- tracked in LOOM-1234
 const Input = forwardRef(...);
 ```
 
